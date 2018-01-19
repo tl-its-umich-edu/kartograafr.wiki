@@ -1,4 +1,5 @@
 _How to know if an assignment is closed and cloning should happen?_
+
 There could be assignments that are closed and abandoned.
 
 _Should assignments be locked when assignment is closed?_
